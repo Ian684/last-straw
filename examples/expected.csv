@@ -1,0 +1,5 @@
+id,label,weight,removal_cost,pivotal_count,pivotal_denominator,pivotal_share
+a,Feature A,18,7,10,24,0.416667
+b,Feature B,16,5,6,24,0.250000
+c,Feature C,12,4,6,24,0.250000
+d,Feature D,3,1,2,24,0.083333

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "scenario": "server",
+  "title": "Server memory (GB)",
+  "mode": "exact",
+  "baseline": 72,
+  "capacity": 100,
+  "total": 121,
+  "excess": 21,
+  "headroom": 0,
+  "status": "overloaded",
+  "observed_trigger": "b",
+  "pivotal_denominator": 24,
+  "sample_seed": null,
+  "pivotal": [
+    {
+      "id": "a",
+      "label": "Feature A",
+      "weight": 18,
+      "removal_cost": 7,
+      "count": 10,
+      "share": "0.416667"
+    },
+    {
+      "id": "b",
+      "label": "Feature B",
+      "weight": 16,
+      "removal_cost": 5,
+      "count": 6,
+      "share": "0.250000"
+    },
+    {
+      "id": "c",
+      "label": "Feature C",
+      "weight": 12,
+      "removal_cost": 4,
+      "count": 6,
+      "share": "0.250000"
+    },
+    {
+      "id": "d",
+      "label": "Feature D",
+      "weight": 3,
+      "removal_cost": 1,
+      "count": 2,
+      "share": "0.083333"
+    }
+  ],
+  "minimal_overload_sets": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "b",
+      "c",
+      "d"
+    ]
+  ],
+  "minimum_removal": {
+    "status": "feasible",
+    "cost": 8,
+    "count": 2,
+    "sets": [
+      [
+        "a",
+        "d"
+      ]
+    ]
+  }
+}
