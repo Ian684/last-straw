@@ -1,0 +1,35 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='390' viewBox='0 0 860 390' role='img'>
+<rect width='860' height='390' rx='12' fill='#fcfcfb' stroke='#e6e5e1'/>
+<text x='24.0' y='36.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='19' fill='#0b0b0b' text-anchor='start' font-weight='600'>Server memory: who tips it over capacity?</text>
+<text x='24.0' y='58.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#52514e' text-anchor='start' font-weight='400'>Baseline 72 GB + four features = 121 GB vs capacity 100 GB (excess 21); cheapest fix removes {a, d} at cost 8</text>
+<text x='24.0' y='374.0' font-family='Cascadia Mono, Consolas, monospace' font-size='11' fill='#8a8984' text-anchor='start' font-weight='400'>Source: python -m last_straw analyze server --format json</text>
+<rect x='40.0' y='92' width='462.1' height='34' rx='3' fill='#b4b2a9'><title>baseline: 72 GB</title></rect>
+<text x='271.1' y='114.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#0b0b0b' text-anchor='middle' font-weight='600'>baseline 72</text>
+<rect x='504.1' y='92' width='114.0' height='34' rx='3' fill='#2a78d6'><title>a: 18 GB</title></rect>
+<text x='561.1' y='114.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#ffffff' text-anchor='middle' font-weight='600'>a 18</text>
+<rect x='620.2' y='92' width='101.1' height='34' rx='3' fill='#2a78d6'><title>b: 16 GB</title></rect>
+<text x='670.7' y='114.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#ffffff' text-anchor='middle' font-weight='600'>b 16</text>
+<rect x='723.3' y='92' width='75.4' height='34' rx='3' fill='#2a78d6'><title>c: 12 GB</title></rect>
+<text x='761.0' y='114.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#ffffff' text-anchor='middle' font-weight='600'>c 12</text>
+<rect x='800.7' y='92' width='17.3' height='34' rx='3' fill='#2a78d6'><title>d: 3 GB</title></rect>
+<text x='809.3' y='114.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#ffffff' text-anchor='middle' font-weight='600'>d 3</text>
+<line x1='684.6' y1='82' x2='684.6' y2='136' stroke='#e34948' stroke-width='2'/>
+<text x='684.6' y='78.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#e34948' text-anchor='middle' font-weight='400'>capacity 100</text>
+<text x='24.0' y='172.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='14' fill='#0b0b0b' text-anchor='start' font-weight='600'>Pivotal share (Shapley–Shubik-style, uniform orderings)</text>
+<text x='214.0' y='203.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>a — Feature A</text>
+<line x1='224' y1='188' x2='224' y2='214' stroke='#8a8984'/>
+<path d='M224,191 H511.66689999999994 Q515.6668999999999,191 515.6668999999999,195 V207 Q515.6668999999999,211 511.66689999999994,211 H224 Z' fill='#2a78d6'><title>a — Feature A: 0.417</title></path>
+<text x='523.7' y='205.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.417  count 10/24</text>
+<text x='214.0' y='237.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>b — Feature B</text>
+<line x1='224' y1='222' x2='224' y2='248' stroke='#8a8984'/>
+<path d='M224,225 H395.0 Q399.0,225 399.0,229 V241 Q399.0,245 395.0,245 H224 Z' fill='#2a78d6'><title>b — Feature B: 0.250</title></path>
+<text x='407.0' y='239.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.250  count 6/24</text>
+<text x='214.0' y='271.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>c — Feature C</text>
+<line x1='224' y1='256' x2='224' y2='282' stroke='#8a8984'/>
+<path d='M224,259 H395.0 Q399.0,259 399.0,263 V275 Q399.0,279 395.0,279 H224 Z' fill='#2a78d6'><title>c — Feature C: 0.250</title></path>
+<text x='407.0' y='273.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.250  count 6/24</text>
+<text x='214.0' y='305.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>d — Feature D</text>
+<line x1='224' y1='290' x2='224' y2='316' stroke='#8a8984'/>
+<path d='M224,293 H278.3331 Q282.3331,293 282.3331,297 V309 Q282.3331,313 278.3331,313 H224 Z' fill='#2a78d6'><title>d — Feature D: 0.083</title></path>
+<text x='290.3' y='307.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.083  count 2/24</text>
+</svg>
