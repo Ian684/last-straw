@@ -1,0 +1,1 @@
+Read the root AGENTS.md in full. It is normative. Implement all requirements and preserve immutable fixtures. Use one branch and one PR only; no direct push to main, self-merge, release, tags, extra permissions or access to other repositories. Report actual tests and CI, metadata and blockers. Prioritize results, not line count or token use.

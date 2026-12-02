@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "budget",
+  "title": "Project budget (units)",
+  "baseline": 35,
+  "capacity": 60,
+  "items": [
+    {
+      "id": "design",
+      "label": "Design",
+      "weight": 12,
+      "removal_cost": 4
+    },
+    {
+      "id": "build",
+      "label": "Build",
+      "weight": 16,
+      "removal_cost": 9
+    },
+    {
+      "id": "review",
+      "label": "Review",
+      "weight": 8,
+      "removal_cost": 3
+    },
+    {
+      "id": "extras",
+      "label": "Extras",
+      "weight": 5,
+      "removal_cost": 2
+    }
+  ]
+}

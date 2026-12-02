@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "server",
+  "title": "Server memory (GB)",
+  "baseline": 72,
+  "capacity": 100,
+  "items": [
+    {
+      "id": "a",
+      "label": "Feature A",
+      "weight": 18,
+      "removal_cost": 7
+    },
+    {
+      "id": "b",
+      "label": "Feature B",
+      "weight": 16,
+      "removal_cost": 5
+    },
+    {
+      "id": "c",
+      "label": "Feature C",
+      "weight": 12,
+      "removal_cost": 4
+    },
+    {
+      "id": "d",
+      "label": "Feature D",
+      "weight": 3,
+      "removal_cost": 1
+    }
+  ]
+}
